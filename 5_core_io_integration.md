@@ -1,33 +1,29 @@
-# Case Studies: QB Core & IO Integration Examples
+@page core_io_integration_readme_md QB Framework: Integrating Core Actors with Asynchronous I/O
+@brief Understand how `qb-core` actors seamlessly leverage `qb-io` for non-blocking network operations, timers, and file handling.
 
-This section provides in-depth analyses of several key example applications that showcase how `qb-core` actors and the `qb-io` library work together to build functional, asynchronous, and concurrent systems. Each case study breaks down the architecture, highlights the QB features used, and explains the design patterns employed.
+# QB Framework: Integrating Core Actors with Asynchronous I/O
 
-Studying these examples is a practical way to see the concepts from the "Core Concepts," "QB-IO Module," and "QB-Core Module" sections applied in more complex scenarios.
+The QB Actor Framework achieves its power and efficiency through the tight and seamless integration of its two primary components: the `qb-core` actor engine and the `qb-io` asynchronous I/O library. While `qb-io` can function as a standalone library, its design is pivotal to how actors in `qb-core` interact with the outside world (networks, file systems) and manage time-based events without blocking.
 
-## Available Example Analyses:
+This section explores how these two modules work in concert, enabling you to build truly concurrent and responsive applications.
 
-*   **[Case Study: Building a TCP Chat System with QB Actors](./chat_tcp_analysis.md)**
-    *   Demonstrates a multi-core TCP chat server and client. Covers actor-based TCP client/server development, custom protocol handling, and session management.
+## Core Principles of Integration
 
-*   **[Case Study: Simulating Distributed Computing with QB Actors](./distributed_computing_analysis.md)**
-    *   Showcases task distribution, parallel processing by worker actors, basic load balancing concepts, and system monitoring in a simulated distributed environment.
+*   **Shared Event Loop:** The key integration point is the event loop (`qb::io::async::listener`). Each `qb::VirtualCore` (the execution context for actors) runs its own `listener`. This *single loop* per core manages both actor events and I/O events.
+*   **Non-Blocking Actors:** When an actor performs an I/O operation using `qb-io` (e.g., network reads/writes), the operation is initiated non-blockingly. The `listener` notifies the actor when the operation completes or data is ready, typically by invoking an `on(...)` handler.
+*   **Unified Scheduling:** Timers and delayed tasks scheduled via `qb::io::async::callback` or `qb::io::async::with_timeout` are handled by the same `listener` that dispatches actor events.
 
-*   **[Case Study: Building a File System Monitor with QB Actors](./file_monitor_analysis.md)**
-    *   Illustrates how to use `qb-io`'s asynchronous file/directory watching capabilities within an actor-based system to react to file system changes.
+## Key Topics in This Section:
 
-*   **[Case Study: Asynchronous File Processing with Manager-Worker Actors](./file_processor_analysis.md)**
-    *   Explains a Manager-Worker pattern for distributing potentially blocking file I/O tasks across multiple worker actors, maintaining system responsiveness.
+*   **[Asynchronous Operations within Actors](./async_in_actors.md)**
+    *   Learn how actors can use `qb::io::async::callback` for timers and deferred tasks, and `qb::io::async::with_timeout` for managing inactivity or operational timeouts. Also covers strategies for handling blocking file I/O from actors asynchronously.
 
-*   **[Case Study: A Publish/Subscribe Message Broker with QB Actors](./message_broker_analysis.md)**
-    *   Details the implementation of a topic-based publish/subscribe message broker using actors for logic and TCP for transport, highlighting efficient message fan-out techniques.
+*   **[Building Network-Enabled Actors](./network_actors.md)**
+    *   Discover how to make your actors network clients or servers using the `qb::io::use<>` helper template, integrating TCP, UDP, and SSL/TLS capabilities directly into actor logic.
 
-## Learning from Examples
+*   **[Case Studies: Example Analyses](./examples/README.md)**
+    *   Explore detailed walkthroughs of complex examples (`chat_tcp`, `distributed_computing`, `file_monitor`, `file_processor`, `message_broker`) to see how `qb-core` and `qb-io` are used together to build substantial applications.
 
-Each analysis aims to:
-*   Clarify the **purpose and architecture** of the example.
-*   Pinpoint **how specific QB features** (like `qb::io::use<>`, `qb::io::async::callback`, custom events, protocols) are utilized.
-*   Discuss the **design patterns** and **QB concepts** being illustrated.
+Understanding this integration is key to unlocking the full potential of the QB Actor Framework, enabling you to build applications that are not only concurrently sound but also exceptionally performant and responsive to external events and I/O demands.
 
-We recommend reviewing these analyses after you have a grasp of the foundational concepts of QB.
-
-**(Return to:** [Core & IO Integration Overview](../README.md)**) 
+**(Next:** Dive into [Integrating Core & IO: Async Operations in Actors](./async_in_actors.md) or [Integrating Core & IO: Network Actors](./network_actors.md) for more specific details.**) 
