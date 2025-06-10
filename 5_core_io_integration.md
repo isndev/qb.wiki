@@ -21,7 +21,7 @@ This section explores how these two modules work in concert, enabling you to bui
 *   **[Building Network-Enabled Actors](./network_actors.md)**
     *   Discover how to make your actors network clients or servers using the `qb::io::use<>` helper template, integrating TCP, UDP, and SSL/TLS capabilities directly into actor logic.
 
-*   **[Case Studies: Example Analyses](./examples/README.md)**
+*   **[Case Studies: Example Analyses](./case_studies.md)**
     *   Explore detailed walkthroughs of complex examples (`chat_tcp`, `distributed_computing`, `file_monitor`, `file_processor`, `message_broker`) to see how `qb-core` and `qb-io` are used together to build substantial applications.
 
 Understanding this integration is key to unlocking the full potential of the QB Actor Framework, enabling you to build applications that are not only concurrently sound but also exceptionally performant and responsive to external events and I/O demands.
