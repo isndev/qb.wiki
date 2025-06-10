@@ -20,6 +20,6 @@ This section delves into the foundational concepts that underpin the QB Actor Fr
 
 Once you are comfortable with these core concepts, you may want to explore:
 
-*   The **[QB-IO Module Documentation](../3_qb_io/README.md)** for a detailed look at the asynchronous I/O library.
-*   The **[QB-Core Module Documentation](../4_qb_core/README.md)** for specifics on the actor engine.
-*   The **[Getting Started Guide](../6_guides/getting_started.md)** if you haven't already, to see these concepts in a practical example. 
+*   The **[QB-IO Module Documentation](./3_qb_io)** for a detailed look at the asynchronous I/O library.
+*   The **[QB-Core Module Documentation](./4_qb_core)** for specifics on the actor engine.
+*   The **[Getting Started Guide](./getting_started.md)** if you haven't already, to see these concepts in a practical example. 
