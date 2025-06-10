@@ -6,7 +6,7 @@ This section provides a detailed exploration of `qb-core`'s architecture, its fu
 
 ## Key Topics in This Section:
 
-*   **[QB-Core: Key Features & Capabilities](./features.md)**
+*   **[QB-Core: Key Features & Capabilities](./core_features.md)**
     *   A summary of the core features provided by the QB Actor Engine, including actor lifecycle management, the event system, concurrency and scheduling capabilities, and common actor utilities.
 
 *   **[QB-Core: Mastering `qb::Actor`](./actor.md)**
