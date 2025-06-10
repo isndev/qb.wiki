@@ -15,4 +15,4 @@ Welcome to the QB Actor Framework! This section provides the essential starting 
 After familiarizing yourself with this introductory material, we recommend proceeding to:
 
 *   The **[Getting Started Guide](./getting_started.md)** for a practical walkthrough of setting up and running your first QB application.
-*   The **[Core Concepts](./2_core_concepts.md)** section to understand the fundamental building blocks like actors, events, and the asynchronous model in more detail. 
+*   The **[Core Concepts](./2_core_concepts)** section to understand the fundamental building blocks like actors, events, and the asynchronous model in more detail. 
