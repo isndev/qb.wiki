@@ -1,6 +1,3 @@
-@page introduction_readme QB Framework: Introduction
-@brief Start here to understand the QB Actor Framework, its purpose, core philosophy, and how to get started.
-
 # Introduction to the QB Actor Framework
 
 Welcome to the QB Actor Framework! This section provides the essential starting points for understanding what QB is, why it was created, and the fundamental principles that guide its design. Whether you are new to actor systems or evaluating QB for your next C++ project, these pages will give you a solid foundation.
