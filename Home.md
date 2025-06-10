@@ -1,6 +1,3 @@
-@page readme_main QB Actor Framework README  
-@brief Main README for the QB Actor Framework, providing an overview and navigation.
-
 # QB Actor Framework
 
 **High-Performance C++17 Actor Framework for Concurrent & Distributed Systems**
