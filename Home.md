@@ -14,9 +14,9 @@ QB provides developers with tools to manage concurrency through isolated actors 
 
 QB is built upon principles designed for performance and maintainability in concurrent environments:
 
-1.  **Actor Model:** State encapsulation and asynchronous message passing as the primary means of interaction, reducing complexity associated with shared state and locking. ([Read More](./1_introduction/philosophy.md#1-the-actor-model))
-2.  **Asynchronous I/O:** Non-blocking, event-driven I/O for high throughput and responsiveness, managed by the `qb-io` layer. ([Read More](./1_introduction/philosophy.md#2-asynchronous-io-qb-io))
-3.  **Performance:** Emphasis on multi-core scalability, efficient messaging (including lock-free mechanisms), and low-overhead abstractions. ([Read More](./1_introduction/philosophy.md#3-performance-and-efficiency))
+1.  **Actor Model:** State encapsulation and asynchronous message passing as the primary means of interaction, reducing complexity associated with shared state and locking. ([Read More](./philosophy.md#1-the-actor-model))
+2.  **Asynchronous I/O:** Non-blocking, event-driven I/O for high throughput and responsiveness, managed by the `qb-io` layer. ([Read More](./philosophy.md#2-asynchronous-io-qb-io))
+3.  **Performance:** Emphasis on multi-core scalability, efficient messaging (including lock-free mechanisms), and low-overhead abstractions. ([Read More](./philosophy.md#3-performance-and-efficiency))
 
 ## High-Level Architecture
 
@@ -63,7 +63,7 @@ This documentation provides a comprehensive guide to the QB framework:
 6.  **[Guides](./6_guides/)**: Practical tutorials and pattern implementations.
 7.  **[Reference](./7_reference/)**: Build system, testing procedures, and API summaries.
 
-**New Users:** Start with the **[Getting Started Guide](./6_guides/getting_started.md)**.
+**New Users:** Start with the **[Getting Started Guide](./getting_started.md)**.
 
 ## License
 
